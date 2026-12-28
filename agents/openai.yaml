@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Continuity"
+  short_description: "Keep project records useful across sessions and branches"
+  default_prompt: "Use $project-continuity to prepare a handoff at the lightest useful depth."
